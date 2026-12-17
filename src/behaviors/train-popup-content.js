@@ -57,9 +57,15 @@ export default async function install(app) {
       const delay = Number(a.delay_s);
       const id = String(a.trip_id ?? "unbekannt");
       const sourceQuality = String(a.qualitaet ?? a.quality ?? "unbekannt");
+      const segmentRow = row(
+        text("Zwischen ", "#DDE6F5"),
+        text(lastStop, "#DDE6F5", "700"),
+        text(" und ", "#DDE6F5"),
+        text(nextStop, "#DDE6F5", "700")
+      );
       root.append(
         row(text(line, "#FFFFFF", "700"), text(` → ${destination}`, "#DDE6F5")),
-        row(text(`Zwischen ${lastStop} und ${nextStop}`, "#DDE6F5")),
+        segmentRow,
         row(text(`Zugkennung: ${id}`, "#DDE6F5"))
       );
 

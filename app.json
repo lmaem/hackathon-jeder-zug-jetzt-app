@@ -162,7 +162,7 @@
         "id": "train-popup-content",
         "label": "Farbige Zug-Pop-ups",
         "bundlePath": "./src/behaviors/train-popup-content.js",
-        "sourceSha256": "47384a5175f427f9358037bb204e590737c885d5f5915a9958b408cca42dc870",
+        "sourceSha256": "9fdfd04505d2eb3f0047e2dc8d37111b5aa3dc638dad68fee4edd70cc0999ff9",
         "modulePaths": [],
         "config": {
           "layerId": "1a280682159-layer-11"
@@ -170,7 +170,7 @@
         "mounts": [],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-17T09:54:11.920Z"
+        "installedAt": "2026-12-17T10:23:38.217Z"
       },
       {
         "id": "station-scale-symbols",
@@ -309,7 +309,7 @@
         "id": "train-quiz",
         "label": "Interaktives Zuglagen-Quiz",
         "bundlePath": "./src/behaviors/train-quiz.js",
-        "sourceSha256": "b9f98d61589a7c78cdec6db35d13de9a719b3f16f0e9cf6065376db8230e0f55",
+        "sourceSha256": "fe9bbae0690c36b2cedf4aa2dc1dbaefe1d8e92da810fe5cee54280b736406af",
         "modulePaths": [],
         "config": {
           "layerId": "1a280682159-layer-11",
@@ -320,7 +320,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-17T09:44:04.781Z"
+        "installedAt": "2026-12-17T10:22:13.451Z"
       },
       {
         "id": "train-delay-heatmap",
@@ -358,7 +358,7 @@
         "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
         "runtime/shell.css": "fb942d4607c96a26c7e318306758af121da978ce396173a087feea78a4502faf",
         "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
-        "runtime/auth.js": "4ee2e99ac1baefcfb0b942a6abc0feaca2746780535f2bd4ce729662aef9376c",
+        "runtime/auth.js": "0490e769c3300671f47c795878e46ff07da74363c4f86e7d6d79a4a855f7c6d9",
         "nova-app.d.ts": "172932700bee5a6f7966a707ec20d4dbf8906148682a653c84d8e078ff74a85e",
         "nova-design.schema.json": "f820be52151257339a8207a138aa4f301e21febfc2e04711e0d0dfecf8c1918f",
         "runtime/assistant-runtime.js": "134e64eab294f5624050493b2548afe67f5aa8f08fd25159221d3dc72e1166f7"
@@ -377,8 +377,8 @@
       "src/behaviors/train-delay-monitor.js": "a9f88c03f7b2f86299a2eb03b98ba9b39cd6a236355175c0ec35cfa038ddf978",
       "src/behaviors/train-direction-symbols.js": "b64dc05a7562aa229d696ddf059ca48ef6358fe94e35a56c12e9f5f828ea53b8",
       "src/behaviors/train-filter.js": "4336da579d0b9424f8f5b23143e7217b84066503326f9ddc08a66803c40e15a3",
-      "src/behaviors/train-popup-content.js": "78776f3e3f26d74c27eb063136b1db77437c9509bf515b7d11be514b0aba6667",
-      "src/behaviors/train-quiz.js": "c0d1e79d92f0af547f78bfba7af5c9892a462451f5da249b014d00c38ef7c6e4",
+      "src/behaviors/train-popup-content.js": "cacc9e60d20caafc1eb4221bff5198d103582f83e0888cd25de11b81cfb79f2d",
+      "src/behaviors/train-quiz.js": "3e42a614edf29c59f695610b9a5713155afe1221a77f7932818bc6282d910a51",
       "src/styles/app.css": "2dfd6550d6aaba835c7a0b923b34ea2906f9c322691203bde95e908b707b4826"
     },
     "ownedGraphicsLayerIds": [],
