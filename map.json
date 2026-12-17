@@ -1271,15 +1271,15 @@
                 "symbol": {
                   "type": "esriSMS",
                   "color": [
-                    121,
-                    184,
-                    255,
-                    230
+                    242,
+                    165,
+                    65,
+                    179
                   ],
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 8,
+                  "size": 5,
                   "style": "esriSMSCircle",
                   "outline": {
                     "type": "esriSLS",
@@ -1289,7 +1289,7 @@
                       43,
                       255
                     ],
-                    "width": 1,
+                    "width": 0.6,
                     "style": "esriSLSSolid"
                   }
                 }
@@ -2086,7 +2086,7 @@
                 ],
                 "font": {
                   "family": "sans-serif",
-                  "size": 12
+                  "size": 8
                 },
                 "horizontalAlignment": "center",
                 "kerning": true,
@@ -2096,7 +2096,7 @@
                   43,
                   255
                 ],
-                "haloSize": 2,
+                "haloSize": 1,
                 "rotated": false,
                 "text": "",
                 "verticalAlignment": "baseline",
@@ -2165,7 +2165,7 @@
               "angle": 0,
               "xoffset": 0,
               "yoffset": 0,
-              "size": 10,
+              "size": 6,
               "style": "esriSMSTriangle",
               "outline": {
                 "type": "esriSLS",
@@ -2195,7 +2195,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 11,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2228,7 +2228,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 11,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2261,7 +2261,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 12,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2294,7 +2294,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 10,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2331,7 +2331,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 11,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2360,7 +2360,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 11,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2389,7 +2389,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 12,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2418,7 +2418,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 10,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2438,7 +2438,7 @@
           }
         }
       },
-      "showLabels": true,
+      "showLabels": false,
       "popupInfo": {
         "title": "{linie} nach {destination}"
       }

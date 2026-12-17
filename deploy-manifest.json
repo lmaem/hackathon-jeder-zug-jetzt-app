@@ -18,13 +18,13 @@
     "build": "54696dde23086873ce032cf4ddafddcfbf0d2726c4496ebbd8214880b028b812",
     "sdkVersion": "5.2.4"
   },
-  "sourceDigest": "7a785699b88a360ecf24d26e6c85e729ab8d4be221fd1fa1deb1cbccb62979b4",
+  "sourceDigest": "38f78a4bf9e0387974f14cafd62b4159fbcf19d9c00fb55570edabedc07ec8cd",
   "baselineCheck": {
     "version": "1",
     "status": "passed",
     "warningCodes": []
   },
   "portalUrl": "https://sandbox-esridech.maps.arcgis.com",
-  "appId": "7OWjkCWmkvEll0jZ",
+  "appId": "Pa0L4cTHYvkZ6Jd7",
   "deploymentUrl": "https://lmaem.github.io/hackathon-jeder-zug-jetzt-app/"
 }

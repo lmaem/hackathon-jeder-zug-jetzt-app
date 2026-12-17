@@ -326,7 +326,7 @@
         "id": "train-delay-heatmap",
         "label": "Übersichts-Heatmap für Verspätungen",
         "bundlePath": "./src/behaviors/train-delay-heatmap.js",
-        "sourceSha256": "f7776458ad9cd4f83f99191782a18e5c843ee362cc3785d67669e77d20bdfce4",
+        "sourceSha256": "0f6a7d2640c07c373e7310d1d6f29e6671c8094a0659d0bb26775fa1adc495e5",
         "modulePaths": [
           "esri/core/reactiveUtils"
         ],
@@ -339,7 +339,7 @@
           "train-delay-heatmap"
         ],
         "interactions": [],
-        "installedAt": "2026-12-17T09:26:36.748Z"
+        "installedAt": "2026-12-17T10:58:38.889Z"
       }
     ]
   },
@@ -358,7 +358,7 @@
         "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
         "runtime/shell.css": "fb942d4607c96a26c7e318306758af121da978ce396173a087feea78a4502faf",
         "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
-        "runtime/auth.js": "50ce1b5f0e54a69178fa080a2dbf9418daf901367bbfc4d96ff8700a75dea5cf",
+        "runtime/auth.js": "50bf5e01cb658206e2d34698ca0f75f766b8daa7dee934565e7606bf4b4693e7",
         "nova-app.d.ts": "172932700bee5a6f7966a707ec20d4dbf8906148682a653c84d8e078ff74a85e",
         "nova-design.schema.json": "f820be52151257339a8207a138aa4f301e21febfc2e04711e0d0dfecf8c1918f",
         "runtime/assistant-runtime.js": "134e64eab294f5624050493b2548afe67f5aa8f08fd25159221d3dc72e1166f7"
@@ -373,7 +373,7 @@
       "src/behaviors/quiz-launcher.js": "e8f31d7c2ff320ad28a157b41e2ef78e32dc82dfed77ff50245c6a0016253a41",
       "src/behaviors/state-filter.js": "a7cf3a4c8171f33d103cb59fffafeebfd94aa61b41e69a3012dd52e0de68b5b6",
       "src/behaviors/station-scale-symbols.js": "76a2d376bbb96c047c1eec9624468a5fab835df2d3fcaa7acaf0f8b8b059143f",
-      "src/behaviors/train-delay-heatmap.js": "6be061751eae94c175ea7c75204f1f29c5186ca5086cf7760678c1df8633000d",
+      "src/behaviors/train-delay-heatmap.js": "579f92b084ebe7e2ec9358e9655099123ff1ff91c25e2a3badda758d8848f8df",
       "src/behaviors/train-delay-monitor.js": "a9f88c03f7b2f86299a2eb03b98ba9b39cd6a236355175c0ec35cfa038ddf978",
       "src/behaviors/train-direction-symbols.js": "b64dc05a7562aa229d696ddf059ca48ef6358fe94e35a56c12e9f5f828ea53b8",
       "src/behaviors/train-filter.js": "4336da579d0b9424f8f5b23143e7217b84066503326f9ddc08a66803c40e15a3",
