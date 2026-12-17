@@ -82,6 +82,57 @@ export default async function install(app) {
         question: "Welcher Zug hat aktuell die geringste positive Verspätung?",
         ordered: [...features].filter((feature) => delayMinutes(feature) > 0)
           .sort((a, b) => delayMinutes(a) - delayMinutes(b))
+      },
+      {
+        question: "Welcher Zug ist aktuell am zweitstärksten verspätet?",
+        ordered: [...features].sort((a, b) => delayMinutes(b) - delayMinutes(a)).slice(1)
+      },
+      {
+        question: "Welcher Zug ist aktuell am zweitpünktlichsten?",
+        ordered: [...features].sort((a, b) => delayMinutes(a) - delayMinutes(b)).slice(1)
+      },
+      {
+        question: "Welcher Zug hat aktuell mindestens 30 Minuten Verspätung und liegt am weitesten vorn?",
+        ordered: [...features].filter((feature) => delayMinutes(feature) >= 30)
+          .sort((a, b) => delayMinutes(b) - delayMinutes(a))
+      },
+      {
+        question: "Welcher Zug hat aktuell weniger als 5 Minuten Verspätung?",
+        ordered: [...features].filter((feature) => delayMinutes(feature) < 5)
+          .sort((a, b) => delayMinutes(a) - delayMinutes(b))
+      },
+      {
+        question: "Welcher Zug hat aktuell zwischen 5 und 15 Minuten Verspätung?",
+        ordered: [...features].filter((feature) => delayMinutes(feature) >= 5 && delayMinutes(feature) <= 15)
+          .sort((a, b) => delayMinutes(b) - delayMinutes(a))
+      },
+      {
+        question: "Welcher Zug ist aktuell auf dem Weg zum alphabetisch ersten nächsten Halt?",
+        ordered: [...features].sort((a, b) => String(a.attributes.next_stop ?? "").localeCompare(String(b.attributes.next_stop ?? ""), "de"))
+      },
+      {
+        question: "Welcher Zug kommt aus dem alphabetisch ersten letzten Halt?",
+        ordered: [...features].sort((a, b) => String(a.attributes.last_stop ?? "").localeCompare(String(b.attributes.last_stop ?? ""), "de"))
+      },
+      {
+        question: "Welcher Zug hat aktuell die höchste Verspätung unter den angezeigten Antwortmöglichkeiten?",
+        ordered: [...features].sort((a, b) => delayMinutes(b) - delayMinutes(a))
+      },
+      {
+        question: "Welcher Zug hat aktuell die niedrigste Verspätung unter den angezeigten Antwortmöglichkeiten?",
+        ordered: [...features].sort((a, b) => delayMinutes(a) - delayMinutes(b))
+      },
+      {
+        question: "Welcher Zug startet aktuell am weitesten oben in der nach Verspätung sortierten Lage?",
+        ordered: [...features].sort((a, b) => delayMinutes(b) - delayMinutes(a))
+      },
+      {
+        question: "Welcher Zug liegt aktuell am Ende der nach Verspätung sortierten Lage?",
+        ordered: [...features].sort((a, b) => delayMinutes(a) - delayMinutes(b))
+      },
+      {
+        question: "Welcher Zug ist aktuell unter den vier verfügbaren Antworten am wenigsten verspätet?",
+        ordered: [...features].sort((a, b) => delayMinutes(a) - delayMinutes(b))
       }
     ].filter((entry) => uniqueAnswers(entry.ordered).length >= 2);
     if (!catalogs.length) return null;
@@ -146,7 +197,26 @@ export default async function install(app) {
         button.setAttribute("appearance", "outline");
         button.setAttribute("kind", "neutral");
         button.setAttribute("width", "full");
-        button.textContent = optionLabel(answer);
+        const answerInfo = document.createElement("div");
+        answerInfo.className = "quiz-answer-info";
+        answerInfo.style.width = "100%";
+        answerInfo.style.marginRight = "auto";
+        answerInfo.style.textAlign = "left";
+        const a = answer.attributes;
+        const line = document.createElement("div");
+        line.className = "quiz-answer-line";
+        line.textContent = String(a.linie ?? "Zug");
+        const route = document.createElement("div");
+        route.className = "quiz-answer-route";
+        route.append(
+          document.createTextNode("(zwischen "),
+          (() => { const stop = document.createElement("strong"); stop.textContent = String(a.last_stop ?? "unbekannt"); return stop; })(),
+          document.createTextNode(" und "),
+          (() => { const stop = document.createElement("strong"); stop.textContent = String(a.next_stop ?? "unbekannt"); return stop; })(),
+          document.createTextNode(")")
+        );
+        answerInfo.append(line, route);
+        button.append(answerInfo);
         button.addEventListener("click", async () => {
           if (disposed || current !== request) return;
           if (answer !== quiz.correct) {
@@ -161,6 +231,9 @@ export default async function install(app) {
           feedbackText.textContent = `Richtig! ${optionLabel(quiz.correct)} hat aktuell ${delayMinutes(quiz.correct)} Minuten Verspätung.`;
           feedback.setAttribute("kind", "success");
           feedback.open = true;
+          const track = trainRun.getBoundingClientRect();
+          trainIcon.style.left = `${track.left}px`;
+          trainIcon.style.top = `${track.top + 2}px`;
           trainRun.classList.remove("is-running");
           void trainRun.offsetWidth;
           trainRun.classList.add("is-running");
@@ -168,7 +241,7 @@ export default async function install(app) {
           highlight = layerView.highlight(quiz.correct);
           await app.view.goTo({ target: quiz.correct.geometry, scale: 25000 }, { duration: 600 });
           app.view.openPopup({ features: [quiz.correct], location: quiz.correct.geometry });
-          completionTimer = setTimeout(close, 1900);
+          completionTimer = setTimeout(close, 3550);
         });
         answerGroup.append(button);
       }

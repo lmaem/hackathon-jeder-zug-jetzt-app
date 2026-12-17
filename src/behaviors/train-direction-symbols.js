@@ -89,7 +89,9 @@ export default async function install(app) {
           { value: 25000, size: 20 },
           { value: 100000, size: 16 },
           { value: 250000, size: 13 },
-          { value: 1000000, size: 10 }
+          { value: 500000, size: 15 },
+          { value: 1250000, size: 10 },
+          { value: 5000000, size: 8 }
         ],
         legendOptions: { title: "Symbolgröße nach Maßstab" }
       }

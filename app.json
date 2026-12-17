@@ -162,7 +162,7 @@
         "id": "train-popup-content",
         "label": "Farbige Zug-Pop-ups",
         "bundlePath": "./src/behaviors/train-popup-content.js",
-        "sourceSha256": "039062d718e1b67366027e50cbe17f3d28ee5dfcea803cd4a595742c0ea07098",
+        "sourceSha256": "47384a5175f427f9358037bb204e590737c885d5f5915a9958b408cca42dc870",
         "modulePaths": [],
         "config": {
           "layerId": "1a280682159-layer-11"
@@ -170,7 +170,7 @@
         "mounts": [],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-16T20:18:55.932Z"
+        "installedAt": "2026-12-17T09:54:11.920Z"
       },
       {
         "id": "station-scale-symbols",
@@ -193,7 +193,7 @@
         "id": "train-direction-symbols",
         "label": "Fahrtrichtung der Züge",
         "bundlePath": "./src/behaviors/train-direction-symbols.js",
-        "sourceSha256": "642bed54b99f8cac06edee9a282aaca51c631bfd04a806b8678d9148f34ad4ea",
+        "sourceSha256": "250fcecce84112cb45f065e605f7eebaeeea3e4788131e8dd9d50629ba9428fb",
         "modulePaths": [
           "esri/core/reactiveUtils"
         ],
@@ -203,7 +203,7 @@
         "mounts": [],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-17T08:19:18.751Z"
+        "installedAt": "2026-12-17T09:11:13.783Z"
       },
       {
         "id": "clear-map-selection",
@@ -309,7 +309,7 @@
         "id": "train-quiz",
         "label": "Interaktives Zuglagen-Quiz",
         "bundlePath": "./src/behaviors/train-quiz.js",
-        "sourceSha256": "660f5cc79362bd2500e6b376650c6deddcf6ff0095b267485b81dab3810f03e8",
+        "sourceSha256": "b9f98d61589a7c78cdec6db35d13de9a719b3f16f0e9cf6065376db8230e0f55",
         "modulePaths": [],
         "config": {
           "layerId": "1a280682159-layer-11",
@@ -320,7 +320,26 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-16T22:32:51.592Z"
+        "installedAt": "2026-12-17T09:44:04.781Z"
+      },
+      {
+        "id": "train-delay-heatmap",
+        "label": "Übersichts-Heatmap für Verspätungen",
+        "bundlePath": "./src/behaviors/train-delay-heatmap.js",
+        "sourceSha256": "f7776458ad9cd4f83f99191782a18e5c843ee362cc3785d67669e77d20bdfce4",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "layerId": "1a280682159-layer-11",
+          "overviewScale": 500000
+        },
+        "mounts": [],
+        "ownedLayerIds": [
+          "train-delay-heatmap"
+        ],
+        "interactions": [],
+        "installedAt": "2026-12-17T09:26:36.748Z"
       }
     ]
   },
@@ -339,7 +358,7 @@
         "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
         "runtime/shell.css": "fb942d4607c96a26c7e318306758af121da978ce396173a087feea78a4502faf",
         "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
-        "runtime/auth.js": "853a1b830ba6d2a15a0a660bf357c3b00fdd4aac60d7cb9c7f69567d9d3f6185",
+        "runtime/auth.js": "4ee2e99ac1baefcfb0b942a6abc0feaca2746780535f2bd4ce729662aef9376c",
         "nova-app.d.ts": "172932700bee5a6f7966a707ec20d4dbf8906148682a653c84d8e078ff74a85e",
         "nova-design.schema.json": "f820be52151257339a8207a138aa4f301e21febfc2e04711e0d0dfecf8c1918f",
         "runtime/assistant-runtime.js": "134e64eab294f5624050493b2548afe67f5aa8f08fd25159221d3dc72e1166f7"
@@ -354,12 +373,13 @@
       "src/behaviors/quiz-launcher.js": "e8f31d7c2ff320ad28a157b41e2ef78e32dc82dfed77ff50245c6a0016253a41",
       "src/behaviors/state-filter.js": "a7cf3a4c8171f33d103cb59fffafeebfd94aa61b41e69a3012dd52e0de68b5b6",
       "src/behaviors/station-scale-symbols.js": "76a2d376bbb96c047c1eec9624468a5fab835df2d3fcaa7acaf0f8b8b059143f",
+      "src/behaviors/train-delay-heatmap.js": "6be061751eae94c175ea7c75204f1f29c5186ca5086cf7760678c1df8633000d",
       "src/behaviors/train-delay-monitor.js": "a9f88c03f7b2f86299a2eb03b98ba9b39cd6a236355175c0ec35cfa038ddf978",
-      "src/behaviors/train-direction-symbols.js": "80e07ae310b6cbbf06a0c69a2ded9ee6e4276934d19e37dbe3e8ae1a9a791a9f",
+      "src/behaviors/train-direction-symbols.js": "b64dc05a7562aa229d696ddf059ca48ef6358fe94e35a56c12e9f5f828ea53b8",
       "src/behaviors/train-filter.js": "4336da579d0b9424f8f5b23143e7217b84066503326f9ddc08a66803c40e15a3",
-      "src/behaviors/train-popup-content.js": "209abaeb53700b1491be3348148cdbbec560db66045e02cb8501918e6243a88f",
-      "src/behaviors/train-quiz.js": "174259e220e8d215afc99dde1dc17e36e6d073331ce31044d1ec97eb430ea950",
-      "src/styles/app.css": "9787ac4d2c7ab1174e555f976c5c9d70c6cb09d8ff087ab943321d6c87ad25f4"
+      "src/behaviors/train-popup-content.js": "78776f3e3f26d74c27eb063136b1db77437c9509bf515b7d11be514b0aba6667",
+      "src/behaviors/train-quiz.js": "c0d1e79d92f0af547f78bfba7af5c9892a462451f5da249b014d00c38ef7c6e4",
+      "src/styles/app.css": "2dfd6550d6aaba835c7a0b923b34ea2906f9c322691203bde95e908b707b4826"
     },
     "ownedGraphicsLayerIds": [],
     "origin": {

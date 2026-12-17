@@ -1271,15 +1271,15 @@
                 "symbol": {
                   "type": "esriSMS",
                   "color": [
-                    121,
-                    184,
-                    255,
-                    230
+                    242,
+                    165,
+                    65,
+                    179
                   ],
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 10,
+                  "size": 5,
                   "style": "esriSMSCircle",
                   "outline": {
                     "type": "esriSLS",
@@ -1289,7 +1289,7 @@
                       43,
                       255
                     ],
-                    "width": 1,
+                    "width": 0.6,
                     "style": "esriSLSSolid"
                   }
                 }
@@ -1921,12 +1921,14 @@
     },
     {
       "id": "1a280682159-layer-11",
+      "opacity": 0.58,
       "disablePopup": false,
       "title": "Zugpositionen interpoliert (live)",
       "url": "https://eu1-iot.arcgis.com/standard/a0sekylfyspuwdkh/maps/arcgis/rest/services/JZJ_Zugpositionen_StoreLatest/FeatureServer/0",
       "visibility": true,
       "itemId": "81181cba9ebf4b9ca07a9c6b2c6c485e",
       "layerType": "ArcGISFeatureLayer",
+      "refreshInterval": 0.1,
       "featureEffect": null,
       "layerDefinition": {
         "fieldConfigurations": [
@@ -2084,7 +2086,7 @@
                 ],
                 "font": {
                   "family": "sans-serif",
-                  "size": 12
+                  "size": 8
                 },
                 "horizontalAlignment": "center",
                 "kerning": true,
@@ -2094,7 +2096,7 @@
                   43,
                   255
                 ],
-                "haloSize": 2,
+                "haloSize": 1,
                 "rotated": false,
                 "text": "",
                 "verticalAlignment": "baseline",
@@ -2135,8 +2137,16 @@
                     "value": 250000
                   },
                   {
+                    "size": 15,
+                    "value": 500000
+                  },
+                  {
                     "size": 10,
-                    "value": 1000000
+                    "value": 1250000
+                  },
+                  {
+                    "size": 8,
+                    "value": 5000000
                   }
                 ]
               }
@@ -2155,7 +2165,7 @@
               "angle": 0,
               "xoffset": 0,
               "yoffset": 0,
-              "size": 10,
+              "size": 6,
               "style": "esriSMSTriangle",
               "outline": {
                 "type": "esriSLS",
@@ -2185,7 +2195,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 11,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2218,7 +2228,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 11,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2251,7 +2261,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 12,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2284,7 +2294,7 @@
                       "angle": 0,
                       "xoffset": 0,
                       "yoffset": 0,
-                      "size": 10,
+                      "size": 6,
                       "style": "esriSMSTriangle",
                       "outline": {
                         "type": "esriSLS",
@@ -2321,7 +2331,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 11,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2350,7 +2360,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 11,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2379,7 +2389,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 12,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2408,7 +2418,7 @@
                   "angle": 0,
                   "xoffset": 0,
                   "yoffset": 0,
-                  "size": 10,
+                  "size": 6,
                   "style": "esriSMSTriangle",
                   "outline": {
                     "type": "esriSLS",
@@ -2428,9 +2438,9 @@
           }
         }
       },
-      "showLabels": true,
+      "showLabels": false,
       "popupInfo": {
-        "title": "{linie} · Live-Zugposition"
+        "title": "{linie} nach {destination}"
       }
     },
     {
