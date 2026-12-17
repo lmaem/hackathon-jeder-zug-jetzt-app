@@ -1,0 +1,386 @@
+{
+  "version": "0.6",
+  "kind": "app",
+  "generatedAt": "2026-12-16T19:39:41.607Z",
+  "item": {
+    "title": "Jeder Zug. Jetzt.",
+    "subtitle": "LIVE-LAGEBILD · BERECHNETE POSITIONEN"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "dashboard",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark"
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "quiz-launcher"
+          },
+          {
+            "type": "customMount",
+            "id": "state-filter"
+          },
+          {
+            "type": "customMount",
+            "id": "data-status"
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "width": "400px",
+        "title": "Gesamtlage",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "hover": "none",
+            "id": "train-delay-monitor",
+            "title": "Aktuelle Verspätungen"
+          },
+          {
+            "type": "customMount",
+            "id": "train-quiz"
+          }
+        ]
+      },
+      "footer": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "text",
+            "id": "data-notice",
+            "content": "Positionen berechnet, keine GPS-Messungen · Live-Daten: GTFS.de/DELFI · DB InfraGO AG (CC BY 4.0)",
+            "format": "plain"
+          },
+          {
+            "type": "customMount",
+            "id": "train-filter"
+          },
+          {
+            "type": "customMount",
+            "id": "chat-launcher-hint"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "default-home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "default-scale-bar",
+        "type": "scaleBar",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "train-ai-chat",
+        "type": "assistant",
+        "title": "Reiseassistent",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "floatingAssistantBlocks": [
+      {
+        "type": "assistant",
+        "id": "train-ai-chat-block",
+        "widgetId": "train-ai-chat",
+        "title": "Frag die KI zu deiner Karte!"
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "train-delay-monitor",
+        "label": "Live-Verspätungsmonitor",
+        "bundlePath": "./src/behaviors/train-delay-monitor.js",
+        "sourceSha256": "9be016bc8d14ac39c82222209e02c27b92a8500d4342b2730ee7b924b619c23e",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a280682159-layer-11",
+          "mountId": "train-delay-monitor"
+        },
+        "mounts": [
+          "train-delay-monitor"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-17T08:33:23.525Z"
+      },
+      {
+        "id": "data-status",
+        "label": "Live-Datenstand",
+        "bundlePath": "./src/behaviors/data-status.js",
+        "sourceSha256": "a6f603a44c198e065a6bfeaa4b0de3ddb09ecec3b115df01779e80ff417156c7",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a280682159-layer-11",
+          "mountId": "data-status"
+        },
+        "mounts": [
+          "data-status"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T20:20:01.867Z"
+      },
+      {
+        "id": "train-popup-content",
+        "label": "Farbige Zug-Pop-ups",
+        "bundlePath": "./src/behaviors/train-popup-content.js",
+        "sourceSha256": "039062d718e1b67366027e50cbe17f3d28ee5dfcea803cd4a595742c0ea07098",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a280682159-layer-11"
+        },
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T20:18:55.932Z"
+      },
+      {
+        "id": "station-scale-symbols",
+        "label": "Maßstabsabhängige Bahnhofssymbole",
+        "bundlePath": "./src/behaviors/station-scale-symbols.js",
+        "sourceSha256": "aa5b931566263102ff7e7ffc4938147112ac70276fa36c813d213517c6e4bf99",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "layerId": "1a2805906f2-layer-8",
+          "detailScale": 500000
+        },
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T20:47:49.897Z"
+      },
+      {
+        "id": "train-direction-symbols",
+        "label": "Fahrtrichtung der Züge",
+        "bundlePath": "./src/behaviors/train-direction-symbols.js",
+        "sourceSha256": "642bed54b99f8cac06edee9a282aaca51c631bfd04a806b8678d9148f34ad4ea",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "layerId": "1a280682159-layer-11"
+        },
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-17T08:19:18.751Z"
+      },
+      {
+        "id": "clear-map-selection",
+        "label": "Kartenauswahl aufheben",
+        "bundlePath": "./src/behaviors/clear-map-selection.js",
+        "sourceSha256": "b7a9da6b95250b8e739d75a8685d7c7b4fbc54287b3456e5a92d804a63049fce",
+        "modulePaths": [],
+        "config": {
+          "selectableLayerIds": [
+            "1a280682159-layer-11",
+            "1a2805906f2-layer-8"
+          ]
+        },
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "clear-selection-on-empty-map-click",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "clear-map-selection"
+          }
+        ],
+        "installedAt": "2026-12-16T22:27:58.319Z"
+      },
+      {
+        "id": "train-filter",
+        "label": "Zugfilter",
+        "bundlePath": "./src/behaviors/train-filter.js",
+        "sourceSha256": "808e40b2e68f632dd4ac599322d675f5a2ec260db8236deeb9c8c5010d8cf4be",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a280682159-layer-11",
+          "mountId": "train-filter"
+        },
+        "mounts": [
+          "train-filter"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T21:30:38.199Z"
+      },
+      {
+        "id": "chat-launcher-hint",
+        "label": "Hinweis zum Kartenchat",
+        "bundlePath": "./src/behaviors/chat-launcher-hint.js",
+        "sourceSha256": "0ca3782cdd6cda3a7f6aa1abddefa049d29ad48cbfe1173e6bc47d30bba12c2a",
+        "modulePaths": [],
+        "config": {
+          "mountId": "chat-launcher-hint"
+        },
+        "mounts": [
+          "chat-launcher-hint"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T21:48:00.324Z"
+      },
+      {
+        "id": "state-filter",
+        "label": "Bundeslandkarte filtern",
+        "bundlePath": "./src/behaviors/state-filter.js",
+        "sourceSha256": "b7761bb6ced2ea7f71e4b6ff5832369fe9594c6306c89c7c6353005c97a87be3",
+        "modulePaths": [],
+        "config": {
+          "mountId": "state-filter",
+          "boundaryLayerId": "1a280b13fd3-layer-65",
+          "filterLayerIds": [
+            "1a2805906ee-layer-4",
+            "1a2805906f0-layer-5",
+            "1a2805906f1-layer-6",
+            "1a2805906f2-layer-7",
+            "1a2805906f2-layer-8",
+            "1a2805906f3-layer-9",
+            "1a280682159-layer-11"
+          ]
+        },
+        "mounts": [
+          "state-filter"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T21:15:14.935Z"
+      },
+      {
+        "id": "quiz-launcher",
+        "label": "Zuglagen-Quiz öffnen",
+        "bundlePath": "./src/behaviors/quiz-launcher.js",
+        "sourceSha256": "52e0773afcd0ba245fad55422c44db37a63ef53648e7dddf830f33d538b4a17c",
+        "modulePaths": [],
+        "config": {
+          "mountId": "quiz-launcher"
+        },
+        "mounts": [
+          "quiz-launcher"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T22:51:57.246Z"
+      },
+      {
+        "id": "train-quiz",
+        "label": "Interaktives Zuglagen-Quiz",
+        "bundlePath": "./src/behaviors/train-quiz.js",
+        "sourceSha256": "660f5cc79362bd2500e6b376650c6deddcf6ff0095b267485b81dab3810f03e8",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a280682159-layer-11",
+          "mountId": "train-quiz"
+        },
+        "mounts": [
+          "train-quiz"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T22:32:51.592Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "6cbcc2ad-bccc-4f16-95b3-0efeef5946dd",
+    "presentationMode": "app",
+    "appStylesheet": "src/styles/app.css",
+    "runtime": {
+      "build": "54696dde23086873ce032cf4ddafddcfbf0d2726c4496ebbd8214880b028b812",
+      "revision": 78,
+      "sdkVersion": "5.2.4",
+      "assistantVersion": "0.0.1-dev.73",
+      "files": {
+        "index.html": "66670edd3f6c11500a176a536060e065d413b9626fce4b511a108f16423afb6e",
+        "runtime/runtime.js": "6aa387366d766d1bf01007018886ebaca9cec33442765b0246e1274e66d401cb",
+        "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
+        "runtime/shell.css": "fb942d4607c96a26c7e318306758af121da978ce396173a087feea78a4502faf",
+        "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
+        "runtime/auth.js": "853a1b830ba6d2a15a0a660bf357c3b00fdd4aac60d7cb9c7f69567d9d3f6185",
+        "nova-app.d.ts": "172932700bee5a6f7966a707ec20d4dbf8906148682a653c84d8e078ff74a85e",
+        "nova-design.schema.json": "f820be52151257339a8207a138aa4f301e21febfc2e04711e0d0dfecf8c1918f",
+        "runtime/assistant-runtime.js": "134e64eab294f5624050493b2548afe67f5aa8f08fd25159221d3dc72e1166f7"
+      }
+    },
+    "sources": {
+      "design/manifest.json": "ff0b24e8b491c6ce045924191cc7ca04945862ebfa5531b9a0108aa485dec55a",
+      "design/tokens.json": "d21184cf68ed7b792af4d170daadb19cf47ae77b2ca6e6a677f8c5f4474577a8",
+      "src/behaviors/chat-launcher-hint.js": "465b7041de5a1c791824ce1b58f1645c511f3d063bb3c5c3d8875c3f1679c3cb",
+      "src/behaviors/clear-map-selection.js": "23aa8e6aeb679a681c06d6a0942e2e2e4475faf965bcc3fd9f948afbde8d2b20",
+      "src/behaviors/data-status.js": "1180f26d17e5f5cec1bfd1dfe07480d12cbcecf4782485868cb50fc6c37e6ee3",
+      "src/behaviors/quiz-launcher.js": "e8f31d7c2ff320ad28a157b41e2ef78e32dc82dfed77ff50245c6a0016253a41",
+      "src/behaviors/state-filter.js": "a7cf3a4c8171f33d103cb59fffafeebfd94aa61b41e69a3012dd52e0de68b5b6",
+      "src/behaviors/station-scale-symbols.js": "76a2d376bbb96c047c1eec9624468a5fab835df2d3fcaa7acaf0f8b8b059143f",
+      "src/behaviors/train-delay-monitor.js": "a9f88c03f7b2f86299a2eb03b98ba9b39cd6a236355175c0ec35cfa038ddf978",
+      "src/behaviors/train-direction-symbols.js": "80e07ae310b6cbbf06a0c69a2ded9ee6e4276934d19e37dbe3e8ae1a9a791a9f",
+      "src/behaviors/train-filter.js": "4336da579d0b9424f8f5b23143e7217b84066503326f9ddc08a66803c40e15a3",
+      "src/behaviors/train-popup-content.js": "209abaeb53700b1491be3348148cdbbec560db66045e02cb8501918e6243a88f",
+      "src/behaviors/train-quiz.js": "174259e220e8d215afc99dde1dc17e36e6d073331ce31044d1ec97eb430ea950",
+      "src/styles/app.css": "9787ac4d2c7ab1174e555f976c5c9d70c6cb09d8ff087ab943321d6c87ad25f4"
+    },
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://sandbox-esridech.maps.arcgis.com",
+      "mapId": "output-3d83e538-6f6d-49d4-8257-79a61f59b211",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-16T20:18:18.690Z",
+      "sourceItem": {
+        "itemId": "19592530ff4d489cb956334d154f4829",
+        "portalUrl": "https://sandbox-esridech.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 19592530ff4d489cb956334d154f4829 at https://sandbox-esridech.maps.arcgis.com/sharing/rest.",
+      "Opened from portal item 19592530ff4d489cb956334d154f4829 at https://sandbox-esridech.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}

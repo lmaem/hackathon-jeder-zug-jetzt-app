@@ -1,0 +1,2545 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a28059058e-layer-3",
+      "title": "DB Netz",
+      "layers": [
+        {
+          "id": "1a2805906ee-layer-4",
+          "disablePopup": true,
+          "title": "Oe grenzen",
+          "url": "https://services-eu1.arcgis.com/a0sEkylFYspuWdKh/arcgis/rest/services/DB_Netz/FeatureServer/5",
+          "visibility": false,
+          "itemId": "334fa02fdaab44469844c2604fb4971a",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "fieldConfigurations": [
+              {
+                "name": "quell_id",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "SHAPE__Area",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "SHAPE__Length",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              }
+            ]
+          },
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": false
+              },
+              {
+                "fieldName": "art",
+                "isEditable": true,
+                "label": "art",
+                "visible": true
+              },
+              {
+                "fieldName": "bezeichnung",
+                "isEditable": true,
+                "label": "bezeichnung",
+                "visible": true
+              },
+              {
+                "fieldName": "datenquelle",
+                "isEditable": true,
+                "label": "datenquelle",
+                "visible": true
+              },
+              {
+                "fieldName": "datenstand",
+                "isEditable": true,
+                "label": "datenstand",
+                "visible": true
+              },
+              {
+                "fieldName": "importiert_am",
+                "isEditable": true,
+                "label": "importiert_am",
+                "visible": true
+              },
+              {
+                "fieldName": "quell_id",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "quell_id",
+                "visible": true
+              },
+              {
+                "fieldName": "quelle_ebene",
+                "isEditable": true,
+                "label": "quelle_ebene",
+                "visible": true
+              },
+              {
+                "fieldName": "SHAPE__Area",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": false,
+                "label": "SHAPE__Area",
+                "visible": true
+              },
+              {
+                "fieldName": "SHAPE__Length",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": false,
+                "label": "SHAPE__Length",
+                "visible": true
+              },
+              {
+                "fieldName": "standort",
+                "isEditable": true,
+                "label": "standort",
+                "visible": true
+              }
+            ],
+            "title": "Oe grenzen"
+          }
+        },
+        {
+          "id": "1a2805906f0-layer-5",
+          "disablePopup": true,
+          "title": "Tunnel",
+          "url": "https://services-eu1.arcgis.com/a0sEkylFYspuWdKh/arcgis/rest/services/DB_Netz/FeatureServer/4",
+          "itemId": "334fa02fdaab44469844c2604fb4971a",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "fieldConfigurations": [
+              {
+                "name": "km_bis_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "laenge",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "quell_id",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "SHAPE__Length",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "streckennummer",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              }
+            ]
+          },
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": false
+              },
+              {
+                "fieldName": "bezeichnung",
+                "isEditable": true,
+                "label": "bezeichnung",
+                "visible": true
+              },
+              {
+                "fieldName": "bundesland",
+                "isEditable": true,
+                "label": "bundesland",
+                "visible": true
+              },
+              {
+                "fieldName": "datenquelle",
+                "isEditable": true,
+                "label": "datenquelle",
+                "visible": true
+              },
+              {
+                "fieldName": "datenstand",
+                "isEditable": true,
+                "label": "datenstand",
+                "visible": true
+              },
+              {
+                "fieldName": "importiert_am",
+                "isEditable": true,
+                "label": "importiert_am",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_bis_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_l",
+                "isEditable": true,
+                "label": "km_bis_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_m",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_von_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_l",
+                "isEditable": true,
+                "label": "km_von_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_m",
+                "visible": true
+              },
+              {
+                "fieldName": "kreis",
+                "isEditable": true,
+                "label": "kreis",
+                "visible": true
+              },
+              {
+                "fieldName": "laenge",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "laenge",
+                "visible": true
+              },
+              {
+                "fieldName": "quell_id",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "quell_id",
+                "visible": true
+              },
+              {
+                "fieldName": "quelle_ebene",
+                "isEditable": true,
+                "label": "quelle_ebene",
+                "visible": true
+              },
+              {
+                "fieldName": "richtung",
+                "isEditable": true,
+                "label": "richtung",
+                "visible": true
+              },
+              {
+                "fieldName": "SHAPE__Length",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": false,
+                "label": "SHAPE__Length",
+                "visible": true
+              },
+              {
+                "fieldName": "streckenkurzname",
+                "isEditable": true,
+                "label": "streckenkurzname",
+                "visible": true
+              },
+              {
+                "fieldName": "streckennummer",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "streckennummer",
+                "visible": true
+              }
+            ],
+            "title": "Tunnel: {streckenkurzname}"
+          }
+        },
+        {
+          "id": "1a2805906f1-layer-6",
+          "disablePopup": true,
+          "title": "Eisenbahnbrücken",
+          "url": "https://services-eu1.arcgis.com/a0sEkylFYspuWdKh/arcgis/rest/services/DB_Netz/FeatureServer/3",
+          "itemId": "334fa02fdaab44469844c2604fb4971a",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "fieldConfigurations": [
+              {
+                "name": "km_bis_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "laenge",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "quell_id",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "SHAPE__Length",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "streckennummer",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              }
+            ]
+          },
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": false
+              },
+              {
+                "fieldName": "bezeichnung",
+                "isEditable": true,
+                "label": "bezeichnung",
+                "visible": true
+              },
+              {
+                "fieldName": "bundesland",
+                "isEditable": true,
+                "label": "bundesland",
+                "visible": true
+              },
+              {
+                "fieldName": "datenquelle",
+                "isEditable": true,
+                "label": "datenquelle",
+                "visible": true
+              },
+              {
+                "fieldName": "datenstand",
+                "isEditable": true,
+                "label": "datenstand",
+                "visible": true
+              },
+              {
+                "fieldName": "importiert_am",
+                "isEditable": true,
+                "label": "importiert_am",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_bis_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_l",
+                "isEditable": true,
+                "label": "km_bis_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_m",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_von_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_l",
+                "isEditable": true,
+                "label": "km_von_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_m",
+                "visible": true
+              },
+              {
+                "fieldName": "kreis",
+                "isEditable": true,
+                "label": "kreis",
+                "visible": true
+              },
+              {
+                "fieldName": "kreuzungsart",
+                "isEditable": true,
+                "label": "kreuzungsart",
+                "visible": true
+              },
+              {
+                "fieldName": "laenge",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "laenge",
+                "visible": true
+              },
+              {
+                "fieldName": "quell_id",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "quell_id",
+                "visible": true
+              },
+              {
+                "fieldName": "quelle_ebene",
+                "isEditable": true,
+                "label": "quelle_ebene",
+                "visible": true
+              },
+              {
+                "fieldName": "richtung",
+                "isEditable": true,
+                "label": "richtung",
+                "visible": true
+              },
+              {
+                "fieldName": "SHAPE__Length",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": false,
+                "label": "SHAPE__Length",
+                "visible": true
+              },
+              {
+                "fieldName": "streckenkurzname",
+                "isEditable": true,
+                "label": "streckenkurzname",
+                "visible": true
+              },
+              {
+                "fieldName": "streckennummer",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "streckennummer",
+                "visible": true
+              }
+            ],
+            "title": "Eisenbahnbruecken: {streckenkurzname}"
+          }
+        },
+        {
+          "id": "1a2805906f2-layer-7",
+          "disablePopup": true,
+          "title": "Bahnübergänge",
+          "url": "https://services-eu1.arcgis.com/a0sEkylFYspuWdKh/arcgis/rest/services/DB_Netz/FeatureServer/2",
+          "itemId": "334fa02fdaab44469844c2604fb4971a",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "fieldConfigurations": [
+              {
+                "name": "geographische_breite_epsg4326",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "geographische_laenge_epsg4326",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "gk_hochwert_epsg31467",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "gk_rechtswert_epsg31467",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "quell_id",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "streckennummer",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "utm_hochwert_epsg25832",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "utm_rechtswert_epsg25832",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              }
+            ],
+            "drawingInfo": {
+              "renderer": {
+                "type": "simple",
+                "symbol": {
+                  "type": "esriSMS",
+                  "color": [
+                    121,
+                    184,
+                    255,
+                    64
+                  ],
+                  "angle": 0,
+                  "xoffset": 0,
+                  "yoffset": 0,
+                  "size": 3,
+                  "style": "esriSMSCircle",
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      16,
+                      25,
+                      43,
+                      115
+                    ],
+                    "width": 0.4,
+                    "style": "esriSLSSolid"
+                  }
+                }
+              }
+            }
+          },
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": false
+              },
+              {
+                "fieldName": "bezeichnung",
+                "isEditable": true,
+                "label": "bezeichnung",
+                "visible": true
+              },
+              {
+                "fieldName": "bundesland",
+                "isEditable": true,
+                "label": "bundesland",
+                "visible": true
+              },
+              {
+                "fieldName": "datenquelle",
+                "isEditable": true,
+                "label": "datenquelle",
+                "visible": true
+              },
+              {
+                "fieldName": "datenstand",
+                "isEditable": true,
+                "label": "datenstand",
+                "visible": true
+              },
+              {
+                "fieldName": "geographische_breite_epsg4326",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "geographische_breite_epsg4326",
+                "visible": true
+              },
+              {
+                "fieldName": "geographische_laenge_epsg4326",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "geographische_laenge_epsg4326",
+                "visible": true
+              },
+              {
+                "fieldName": "gk_hochwert_epsg31467",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "gk_hochwert_epsg31467",
+                "visible": true
+              },
+              {
+                "fieldName": "gk_rechtswert_epsg31467",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "gk_rechtswert_epsg31467",
+                "visible": true
+              },
+              {
+                "fieldName": "importiert_am",
+                "isEditable": true,
+                "label": "importiert_am",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_bis_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_l",
+                "isEditable": true,
+                "label": "km_bis_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_m",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_von_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_l",
+                "isEditable": true,
+                "label": "km_von_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_m",
+                "visible": true
+              },
+              {
+                "fieldName": "kreis",
+                "isEditable": true,
+                "label": "kreis",
+                "visible": true
+              },
+              {
+                "fieldName": "quell_id",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "quell_id",
+                "visible": true
+              },
+              {
+                "fieldName": "quelle_ebene",
+                "isEditable": true,
+                "label": "quelle_ebene",
+                "visible": true
+              },
+              {
+                "fieldName": "richtung",
+                "isEditable": true,
+                "label": "richtung",
+                "visible": true
+              },
+              {
+                "fieldName": "strassenart",
+                "isEditable": true,
+                "label": "strassenart",
+                "visible": true
+              },
+              {
+                "fieldName": "streckenkurzname",
+                "isEditable": true,
+                "label": "streckenkurzname",
+                "visible": true
+              },
+              {
+                "fieldName": "streckennummer",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "streckennummer",
+                "visible": true
+              },
+              {
+                "fieldName": "technische_sicherung",
+                "isEditable": true,
+                "label": "technische_sicherung",
+                "visible": true
+              },
+              {
+                "fieldName": "utm_hochwert_epsg25832",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "utm_hochwert_epsg25832",
+                "visible": true
+              },
+              {
+                "fieldName": "utm_rechtswert_epsg25832",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "utm_rechtswert_epsg25832",
+                "visible": true
+              }
+            ],
+            "title": "Bahnuebergaenge: {streckenkurzname}"
+          }
+        },
+        {
+          "id": "1a2805906f2-layer-8",
+          "disablePopup": false,
+          "title": "Betriebsstellen",
+          "url": "https://services-eu1.arcgis.com/a0sEkylFYspuWdKh/arcgis/rest/services/DB_Netz/FeatureServer/1",
+          "visibility": true,
+          "itemId": "334fa02fdaab44469844c2604fb4971a",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "minScale": 0,
+            "maxScale": 0,
+            "fieldConfigurations": [
+              {
+                "name": "geographische_breite_epsg4326",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "geographische_laenge_epsg4326",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "gk_hochwert_epsg31467",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "gk_rechtswert_epsg31467",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_lage_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_lage_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_lage_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "quell_id",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "utm_hochwert_epsg25832",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "utm_rechtswert_epsg25832",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              }
+            ],
+            "drawingInfo": {
+              "labelingInfo": [
+                {
+                  "labelExpression": "[bezeichnung]",
+                  "labelExpressionInfo": {
+                    "expression": "$feature.bezeichnung"
+                  },
+                  "labelPlacement": "esriServerPointLabelPlacementAboveCenter",
+                  "maxScale": 0,
+                  "minScale": 250000,
+                  "repeatLabel": true,
+                  "symbol": {
+                    "type": "esriTS",
+                    "color": [
+                      221,
+                      230,
+                      245,
+                      255
+                    ],
+                    "font": {
+                      "family": "Segoe UI",
+                      "size": 9
+                    },
+                    "horizontalAlignment": "center",
+                    "kerning": true,
+                    "haloColor": [
+                      16,
+                      25,
+                      43,
+                      255
+                    ],
+                    "haloSize": 1.25,
+                    "rotated": false,
+                    "text": "",
+                    "verticalAlignment": "baseline",
+                    "xoffset": 0,
+                    "yoffset": 6,
+                    "angle": 0
+                  }
+                }
+              ],
+              "renderer": {
+                "type": "simple",
+                "symbol": {
+                  "type": "esriSMS",
+                  "color": [
+                    121,
+                    184,
+                    255,
+                    230
+                  ],
+                  "angle": 0,
+                  "xoffset": 0,
+                  "yoffset": 0,
+                  "size": 10,
+                  "style": "esriSMSCircle",
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      16,
+                      25,
+                      43,
+                      255
+                    ],
+                    "width": 1,
+                    "style": "esriSLSSolid"
+                  }
+                }
+              }
+            }
+          },
+          "showLabels": true,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": false
+              },
+              {
+                "fieldName": "art",
+                "isEditable": true,
+                "label": "art",
+                "visible": true
+              },
+              {
+                "fieldName": "art_lang",
+                "isEditable": true,
+                "label": "art_lang",
+                "visible": true
+              },
+              {
+                "fieldName": "betriebszustand",
+                "isEditable": true,
+                "label": "betriebszustand",
+                "visible": true
+              },
+              {
+                "fieldName": "bezeichnung",
+                "isEditable": true,
+                "label": "bezeichnung",
+                "visible": true
+              },
+              {
+                "fieldName": "bundesland",
+                "isEditable": true,
+                "label": "bundesland",
+                "visible": true
+              },
+              {
+                "fieldName": "datenquelle",
+                "isEditable": true,
+                "label": "datenquelle",
+                "visible": true
+              },
+              {
+                "fieldName": "datenstand",
+                "isEditable": true,
+                "label": "datenstand",
+                "visible": true
+              },
+              {
+                "fieldName": "geographische_breite_epsg4326",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "geographische_breite_epsg4326",
+                "visible": true
+              },
+              {
+                "fieldName": "geographische_laenge_epsg4326",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "geographische_laenge_epsg4326",
+                "visible": true
+              },
+              {
+                "fieldName": "gk_hochwert_epsg31467",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "gk_hochwert_epsg31467",
+                "visible": true
+              },
+              {
+                "fieldName": "gk_rechtswert_epsg31467",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "gk_rechtswert_epsg31467",
+                "visible": true
+              },
+              {
+                "fieldName": "importiert_am",
+                "isEditable": true,
+                "label": "importiert_am",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_bis_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_l",
+                "isEditable": true,
+                "label": "km_bis_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_m",
+                "visible": true
+              },
+              {
+                "fieldName": "km_lage_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_lage_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_lage_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_lage_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_lage_l",
+                "isEditable": true,
+                "label": "km_lage_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_lage_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_lage_m",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_von_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_l",
+                "isEditable": true,
+                "label": "km_von_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_m",
+                "visible": true
+              },
+              {
+                "fieldName": "kreis",
+                "isEditable": true,
+                "label": "kreis",
+                "visible": true
+              },
+              {
+                "fieldName": "kuerzel",
+                "isEditable": true,
+                "label": "kuerzel",
+                "visible": true
+              },
+              {
+                "fieldName": "quell_id",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "quell_id",
+                "visible": true
+              },
+              {
+                "fieldName": "quelle_ebene",
+                "isEditable": true,
+                "label": "quelle_ebene",
+                "visible": true
+              },
+              {
+                "fieldName": "richtung",
+                "isEditable": true,
+                "label": "richtung",
+                "visible": true
+              },
+              {
+                "fieldName": "streckenkurzname",
+                "isEditable": true,
+                "label": "streckenkurzname",
+                "visible": true
+              },
+              {
+                "fieldName": "streckennummer",
+                "isEditable": true,
+                "label": "streckennummer",
+                "visible": true
+              },
+              {
+                "fieldName": "utm_hochwert_epsg25832",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "utm_hochwert_epsg25832",
+                "visible": true
+              },
+              {
+                "fieldName": "utm_rechtswert_epsg25832",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "utm_rechtswert_epsg25832",
+                "visible": true
+              }
+            ],
+            "title": "Betriebsstellen: {streckenkurzname}"
+          }
+        },
+        {
+          "id": "1a2805906f3-layer-9",
+          "disablePopup": true,
+          "title": "Streckennetz",
+          "url": "https://services-eu1.arcgis.com/a0sEkylFYspuWdKh/arcgis/rest/services/DB_Netz/FeatureServer/0",
+          "visibility": true,
+          "itemId": "334fa02fdaab44469844c2604fb4971a",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "minScale": 0,
+            "maxScale": 0,
+            "fieldConfigurations": [
+              {
+                "name": "geschwindigkeit_kmh",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_bis_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_i",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_km",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "km_von_m",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "laenge",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "quell_id",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "SHAPE__Length",
+                "fieldFormat": {
+                  "type": "number",
+                  "minimumFractionDigits": 2,
+                  "useGrouping": "always"
+                }
+              },
+              {
+                "name": "streckennummer",
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "always"
+                }
+              }
+            ],
+            "drawingInfo": {
+              "renderer": {
+                "type": "simple",
+                "symbol": {
+                  "type": "esriSLS",
+                  "color": [
+                    121,
+                    184,
+                    255,
+                    128
+                  ],
+                  "width": 1.25,
+                  "style": "esriSLSSolid"
+                }
+              }
+            }
+          },
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "OBJECTID",
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": false
+              },
+              {
+                "fieldName": "bauzustand",
+                "isEditable": true,
+                "label": "bauzustand",
+                "visible": true
+              },
+              {
+                "fieldName": "bundesland",
+                "isEditable": true,
+                "label": "bundesland",
+                "visible": true
+              },
+              {
+                "fieldName": "datenquelle",
+                "isEditable": true,
+                "label": "datenquelle",
+                "visible": true
+              },
+              {
+                "fieldName": "datenstand",
+                "isEditable": true,
+                "label": "datenstand",
+                "visible": true
+              },
+              {
+                "fieldName": "db_betrieb",
+                "isEditable": true,
+                "label": "db_betrieb",
+                "visible": true
+              },
+              {
+                "fieldName": "elektrifizierung",
+                "isEditable": true,
+                "label": "elektrifizierung",
+                "visible": true
+              },
+              {
+                "fieldName": "geschwindigkeit",
+                "isEditable": true,
+                "label": "geschwindigkeit",
+                "visible": true
+              },
+              {
+                "fieldName": "geschwindigkeit_kmh",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "geschwindigkeit_kmh",
+                "visible": true
+              },
+              {
+                "fieldName": "gleisanzahl",
+                "isEditable": true,
+                "label": "gleisanzahl",
+                "visible": true
+              },
+              {
+                "fieldName": "importiert_am",
+                "isEditable": true,
+                "label": "importiert_am",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "km_bis_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_bis_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_l",
+                "isEditable": true,
+                "label": "km_bis_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_bis_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_bis_m",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_i",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "km_von_i",
+                "visible": false
+              },
+              {
+                "fieldName": "km_von_km",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_km",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_l",
+                "isEditable": true,
+                "label": "km_von_l",
+                "visible": true
+              },
+              {
+                "fieldName": "km_von_m",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "km_von_m",
+                "visible": true
+              },
+              {
+                "fieldName": "kreis",
+                "isEditable": true,
+                "label": "kreis",
+                "visible": true
+              },
+              {
+                "fieldName": "laenge",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "laenge",
+                "visible": true
+              },
+              {
+                "fieldName": "quell_id",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "quell_id",
+                "visible": true
+              },
+              {
+                "fieldName": "quelle_ebene",
+                "isEditable": true,
+                "label": "quelle_ebene",
+                "visible": true
+              },
+              {
+                "fieldName": "richtung",
+                "isEditable": true,
+                "label": "richtung",
+                "visible": true
+              },
+              {
+                "fieldName": "SHAPE__Length",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 2
+                },
+                "isEditable": false,
+                "label": "SHAPE__Length",
+                "visible": true
+              },
+              {
+                "fieldName": "streckenkurzname",
+                "isEditable": true,
+                "label": "streckenkurzname",
+                "visible": true
+              },
+              {
+                "fieldName": "streckennummer",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "streckennummer",
+                "visible": true
+              }
+            ],
+            "title": "Streckennetz: {streckenkurzname}"
+          }
+        }
+      ],
+      "layerType": "GroupLayer"
+    },
+    {
+      "id": "1a280682159-layer-11",
+      "disablePopup": false,
+      "title": "Zugpositionen interpoliert (live)",
+      "url": "https://eu1-iot.arcgis.com/standard/a0sekylfyspuwdkh/maps/arcgis/rest/services/JZJ_Zugpositionen_StoreLatest/FeatureServer/0",
+      "visibility": true,
+      "itemId": "81181cba9ebf4b9ca07a9c6b2c6c485e",
+      "layerType": "ArcGISFeatureLayer",
+      "featureEffect": null,
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "bearing",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "datenstand",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "delay_s",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "lat",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "lon",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "position_m",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "section_end_m",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "section_end_ts",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "section_start_m",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "section_start_ts",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "segment_number",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "ts",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "labelingInfo": [
+            {
+              "deconflictionStrategy": "none",
+              "labelExpressionInfo": {
+                "expression": "DefaultValue($feature.linie, '')"
+              },
+              "labelPlacement": "esriServerPointLabelPlacementCenterCenter",
+              "repeatLabel": true,
+              "symbol": {
+                "type": "esriTS",
+                "color": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "font": {
+                  "family": "Segoe UI",
+                  "size": 6,
+                  "weight": "bold"
+                },
+                "horizontalAlignment": "center",
+                "kerning": true,
+                "haloColor": [
+                  16,
+                  25,
+                  43,
+                  255
+                ],
+                "haloSize": 0.5,
+                "rotated": false,
+                "text": "",
+                "verticalAlignment": "middle",
+                "xoffset": 0,
+                "yoffset": 0,
+                "angle": 0
+              }
+            },
+            {
+              "deconflictionStrategy": "none",
+              "labelExpressionInfo": {
+                "expression": "var m = Round($feature.delay_s / 60, 0); return '+' + m + IIf(m == 1, ' Minute', ' Minuten');"
+              },
+              "labelPlacement": "esriServerPointLabelPlacementAboveCenter",
+              "repeatLabel": true,
+              "symbol": {
+                "type": "esriTS",
+                "color": [
+                  255,
+                  90,
+                  90,
+                  255
+                ],
+                "font": {
+                  "family": "sans-serif",
+                  "size": 12
+                },
+                "horizontalAlignment": "center",
+                "kerning": true,
+                "haloColor": [
+                  16,
+                  25,
+                  43,
+                  255
+                ],
+                "haloSize": 2,
+                "rotated": false,
+                "text": "",
+                "verticalAlignment": "baseline",
+                "xoffset": 0,
+                "yoffset": 0,
+                "angle": 0
+              },
+              "where": "delay_s >= 60"
+            }
+          ],
+          "renderer": {
+            "type": "uniqueValue",
+            "visualVariables": [
+              {
+                "type": "rotationInfo",
+                "field": "bearing",
+                "legendOptions": {
+                  "title": "Fahrtrichtung"
+                }
+              },
+              {
+                "type": "sizeInfo",
+                "valueExpression": "$view.scale",
+                "legendOptions": {
+                  "title": "Symbolgröße nach Maßstab"
+                },
+                "stops": [
+                  {
+                    "size": 20,
+                    "value": 25000
+                  },
+                  {
+                    "size": 16,
+                    "value": 100000
+                  },
+                  {
+                    "size": 13,
+                    "value": 250000
+                  },
+                  {
+                    "size": 10,
+                    "value": 1000000
+                  }
+                ]
+              }
+            ],
+            "valueExpression": "IIf(IsEmpty($feature.delay_s), 'unsicher', IIf($feature.delay_s < 60, 'puenktlich', IIf($feature.delay_s < 300, 'leicht', 'stark')))",
+            "valueExpressionTitle": "Verspätungsstatus",
+            "defaultLabel": "Unsichere Position",
+            "defaultSymbol": {
+              "type": "esriSMS",
+              "color": [
+                221,
+                230,
+                245,
+                255
+              ],
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "size": 10,
+              "style": "esriSMSTriangle",
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "width": 1,
+                "style": "esriSLSSolid"
+              }
+            },
+            "uniqueValueGroups": [
+              {
+                "classes": [
+                  {
+                    "label": "Pünktlich (< 1 min)",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "color": [
+                        121,
+                        184,
+                        255,
+                        255
+                      ],
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "size": 11,
+                      "style": "esriSMSTriangle",
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid"
+                      }
+                    },
+                    "values": [
+                      [
+                        "puenktlich"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Leicht verspätet (1–5 min)",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "color": [
+                        242,
+                        165,
+                        65,
+                        255
+                      ],
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "size": 11,
+                      "style": "esriSMSTriangle",
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid"
+                      }
+                    },
+                    "values": [
+                      [
+                        "leicht"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Stark verspätet (≥ 5 min)",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "color": [
+                        255,
+                        90,
+                        90,
+                        255
+                      ],
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "size": 12,
+                      "style": "esriSMSTriangle",
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid"
+                      }
+                    },
+                    "values": [
+                      [
+                        "stark"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Unsichere Position",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "color": [
+                        221,
+                        230,
+                        245,
+                        140
+                      ],
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "size": 10,
+                      "style": "esriSMSTriangle",
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid"
+                      }
+                    },
+                    "values": [
+                      [
+                        "unsicher"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "label": "Pünktlich (< 1 min)",
+                "symbol": {
+                  "type": "esriSMS",
+                  "color": [
+                    121,
+                    184,
+                    255,
+                    255
+                  ],
+                  "angle": 0,
+                  "xoffset": 0,
+                  "yoffset": 0,
+                  "size": 11,
+                  "style": "esriSMSTriangle",
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      255,
+                      255,
+                      255,
+                      255
+                    ],
+                    "width": 1,
+                    "style": "esriSLSSolid"
+                  }
+                },
+                "value": "puenktlich"
+              },
+              {
+                "label": "Leicht verspätet (1–5 min)",
+                "symbol": {
+                  "type": "esriSMS",
+                  "color": [
+                    242,
+                    165,
+                    65,
+                    255
+                  ],
+                  "angle": 0,
+                  "xoffset": 0,
+                  "yoffset": 0,
+                  "size": 11,
+                  "style": "esriSMSTriangle",
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      255,
+                      255,
+                      255,
+                      255
+                    ],
+                    "width": 1,
+                    "style": "esriSLSSolid"
+                  }
+                },
+                "value": "leicht"
+              },
+              {
+                "label": "Stark verspätet (≥ 5 min)",
+                "symbol": {
+                  "type": "esriSMS",
+                  "color": [
+                    255,
+                    90,
+                    90,
+                    255
+                  ],
+                  "angle": 0,
+                  "xoffset": 0,
+                  "yoffset": 0,
+                  "size": 12,
+                  "style": "esriSMSTriangle",
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      255,
+                      255,
+                      255,
+                      255
+                    ],
+                    "width": 1,
+                    "style": "esriSLSSolid"
+                  }
+                },
+                "value": "stark"
+              },
+              {
+                "label": "Unsichere Position",
+                "symbol": {
+                  "type": "esriSMS",
+                  "color": [
+                    221,
+                    230,
+                    245,
+                    140
+                  ],
+                  "angle": 0,
+                  "xoffset": 0,
+                  "yoffset": 0,
+                  "size": 10,
+                  "style": "esriSMSTriangle",
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      255,
+                      255,
+                      255,
+                      255
+                    ],
+                    "width": 1,
+                    "style": "esriSLSSolid"
+                  }
+                },
+                "value": "unsicher"
+              }
+            ]
+          }
+        }
+      },
+      "showLabels": true,
+      "popupInfo": {
+        "title": "{linie} · Live-Zugposition"
+      }
+    },
+    {
+      "id": "1a280b13fd3-layer-65",
+      "disablePopup": true,
+      "title": "Bundesländer",
+      "url": "https://services2.arcgis.com/jUpNdisbWqRpMo35/arcgis/rest/services/Bundesländergrenzen_2025/FeatureServer/0",
+      "visibility": false,
+      "itemId": "46bde5cd89224ad8b6e64f32ff25289a",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "WSK",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          },
+          {
+            "alias": "SHAPE__Length",
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "alias": "SHAPE__Area",
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "dark-gray-base-layer",
+        "opacity": 1,
+        "title": "Dark Gray Base",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/5e9b3685f4c24d8781073dd928ebda50/resources/styles/root.json"
+      },
+      {
+        "id": "dark-gray-reference-layer",
+        "opacity": 1,
+        "title": "Dark Gray Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/747cb7a5329c478cbe6981076cc879c5/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "title": "Dunkelgrauer Hintergrund"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.2",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100,
+    "falseM": -100000,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "falseZ": -100000,
+    "mTolerance": 0.001,
+    "mUnits": 10000,
+    "xyTolerance": 0.001,
+    "xyUnits": 10000,
+    "zTolerance": 0.001,
+    "zUnits": 10000
+  },
+  "timeZone": "system",
+  "version": "2.38",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100,
+          "falseM": -100000,
+          "falseX": -20037700,
+          "falseY": -30241100,
+          "falseZ": -100000,
+          "mTolerance": 0.001,
+          "mUnits": 10000,
+          "xyTolerance": 0.001,
+          "xyUnits": 10000,
+          "zTolerance": 0.001,
+          "zUnits": 10000
+        },
+        "xmin": 628799.0847219605,
+        "ymin": 6524392.906657502,
+        "xmax": 877983.7969315149,
+        "ymax": 6768685.649056807
+      },
+      "scale": 1155581.108577,
+      "rotation": 0
+    }
+  }
+}

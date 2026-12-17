@@ -1,0 +1,10 @@
+{
+  "name": "Instrument",
+  "origin": {
+    "id": "instrument",
+    "source": {
+      "kind": "built-in"
+    },
+    "sourceSha256": "6b255b9acdca2f5520b20bfc5e9df1b8795bde5181100ccd83543fa348c9c28e"
+  }
+}
