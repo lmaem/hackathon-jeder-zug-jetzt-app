@@ -265,6 +265,32 @@
   white-space: nowrap;
 }
 #app-mount-data-status strong { color: #F2A541; }
+.data-status-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  line-height: 1.1;
+}
+.data-status-heading {
+  color: #DDE6F5;
+  font-size: 12px;
+  font-weight: 600;
+}
+.data-status-date-time {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.data-status-date {
+  color: #F2A541;
+  font-size: 9px;
+  font-weight: 600;
+}
+.data-status-time {
+  color: #DDE6F5;
+  font-size: 12px;
+  font-weight: 700;
+}
 #app-region-footer {
   display: flex;
   align-items: center;
